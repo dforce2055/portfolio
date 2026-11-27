@@ -1,40 +1,24 @@
-# portfolio-dforce2055
-# Vue 3 + Typescript + Tailwind Template
-### Simple Wather App Vue + Typescript + Tailwind + Firebase
-**DEMO:** <a href="https://portfolio-dforce2055.web.app/" target="_blank">https://portfolio-dforce2055.web.app/</a>
+# Portfolio · Diego Pérez
 
-<div align="center">
-  <img 
-    src="./public/favicon.ico"
-    alt="Portfolio dforce2055"
-    width="200px"
-    style="max-width:200px;"
-  />
-</div>
-## Project setup
-```
+Personal portfolio. Nuxt 4 + Nuxt UI, static site, English at `/` and Spanish at `/es`.
+Same look as [nexusdigital.ar](https://www.nexusdigital.ar): dark by default, Poppins, cyan brand color, glass surfaces.
+
+## Develop
+
+```bash
 npm install
+npm run dev
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
+## Edit the content
+
+All the copy (hero, projects, experience, skills) lives in `app/data/content.ts`, once per locale.
+Project images go in `public/images/projects` and logos in `public/images/companies`.
+
+## Deploy to Firebase Hosting
+
+```bash
+npm run deploy:firebase
 ```
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Run your unit tests
-```
-npm run test:unit
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+This runs `nuxt generate` and publishes `.output/public` to the `portfolio-dforce2055` site.
